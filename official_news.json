@@ -1,9 +1,39 @@
 {
-  "lastChecked": "2026-11-30T04:50:47.316809+00:00",
+  "lastChecked": "2026-11-30T17:37:55.148340+00:00",
   "source": "https://supercell.com/en/games/clashroyale/blog/",
-  "latestUpdateTitle": "End of Support for Older Devices",
-  "latestPublishDate": "2026-11-26T12:08:34.093Z",
+  "latestUpdateTitle": "Merge Tactics: Season 12",
+  "latestPublishDate": "2026-11-30T14:59:52.030Z",
   "articles": [
+    {
+      "title": "Merge Tactics: Season 12",
+      "publishDate": "2026-11-30T14:59:52.030Z",
+      "category": "Clash Royale",
+      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-12",
+      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/4IBn1C5SmAvg4RAxgYLMNB/54c7d56c2ea25792c17e8cb11127c915/small_thumbnail.jpg",
+      "isSmallNews": true,
+      "highlights": [
+        {
+          "title": "",
+          "text": "\\u2018Tis the season for the biggest Merge Tactics update since launch! Coming December 1st: 2-Trait troops are back, a new Ruler joins the party, Ruler Quests 2.0, partial season resets, and a new currency: Merge Tokens! New Ruler"
+        },
+        {
+          "title": "Barbarian King",
+          "text": "Ability : Rallying Rage There\\u2019s no containing it\\u2026 He\\u2019s got plenty of rage to go around!"
+        },
+        {
+          "title": "",
+          "text": "The more HP he loses, the angrier he gets, and the faster his troops become. Their Hit Speed and Movement Speed stack with each round lost. Plus, he\\u2019ll contribute to the Clan Trait count! Ruler Quest : Lose 3/6/9 HP New Skin"
+        },
+        {
+          "title": "",
+          "text": "Gingerbread King and Hall Decker Confetti will be available in the Rulers & Cosmetics Shop later in the season!"
+        },
+        {
+          "title": "",
+          "text": "You can unlock this new Ruler by purchasing his festive skin or by using\\u2026 Merge Tokens! New Currency: Merge Tokens With the new season, Ruler Cards are no more! Now, you can earn Merge Tokens, a new currency that can be used to unlock any Ruler you want, whenever you want."
+        }
+      ]
+    },
     {
       "title": "End of Support for Older Devices",
       "publishDate": "2026-11-26T12:08:34.093Z",
@@ -42,14 +72,6 @@
       "category": "Clash Royale",
       "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-11-balance-changes",
       "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/6i6Hs1VQYMHLsnyLny8epm/b59991703c556135ed7ad1c4bb6692a9/MT_balance_changes_hero.jpg",
-      "isSmallNews": true
-    },
-    {
-      "title": "October Balance Changes",
-      "publishDate": "2026-10-06T06:15:39.011Z",
-      "category": "Clash Royale",
-      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/october-balance-changes-2026",
-      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/1ki2XGCEa3wGnjdbO5VS3v/81e0d15a5bcd79ae3dc7b9792e26c941/720x405.jpg",
       "isSmallNews": true
     }
   ]
