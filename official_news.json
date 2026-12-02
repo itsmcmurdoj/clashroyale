@@ -1,9 +1,39 @@
 {
-  "lastChecked": "2026-12-01T07:59:52.765023+00:00",
+  "lastChecked": "2026-12-02T09:38:15.171400+00:00",
   "source": "https://supercell.com/en/games/clashroyale/blog/",
-  "latestUpdateTitle": "Merge Tactics: Season 12",
-  "latestPublishDate": "2026-11-30T14:59:52.030Z",
+  "latestUpdateTitle": "New Season: Fight the Holiday Spirit!",
+  "latestPublishDate": "2026-12-01T09:08:42.589Z",
   "articles": [
+    {
+      "title": "New Season: Fight the Holiday Spirit!",
+      "publishDate": "2026-12-01T09:08:42.589Z",
+      "category": "Clash Royale",
+      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fight-the-holiday-spirit",
+      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/6yuOwxGaFj9Rcc0Sy1fSio/7374f3ebd1a457913be42c4a7286dc81/Holiday_Spirit_ArticleHeroImage_1440x810.jpg",
+      "isSmallNews": true,
+      "highlights": [
+        {
+          "title": "",
+          "text": "The holiday spirit is taking over the Arena, so grab your pancakes, stock up on Rage, unleash your Hogs, and get ready to FIGHT BACK! Here\\u2019s everything you need to know about the upcoming season: New Champion: Barbarian King New Evolution: Archer Queen Game Modes Album Event Community Events Da"
+        },
+        {
+          "title": "Barbarian King",
+          "text": "Ability: Gauntlet Grab Now taking all that rage into the Arena!"
+        },
+        {
+          "title": "",
+          "text": "Every card your opponent plays fuels Barbarian King\\u2019s rage, and once enough cards hit the Arena, his Rage surfaces and remains until he\\u2019s taken down. Activate his ability to gather nearby enemy troops, then watch him plow through them with a single strike of his sword, dealing massive area"
+        },
+        {
+          "title": "Archer Queen",
+          "text": "Cycles : 1 The FIRST Champion Evolution!"
+        },
+        {
+          "title": "",
+          "text": "Evolved Archer Queen\\u2019s got backup: two Sneaky Archers now fight by her side! Activate her ability to turn the whole squad invisible and boost their hit speed. Champion Evolutions come with a twist! Place Archer Queen Evolution in your Wild Slot, and your remaining slots will merge into one othe"
+        }
+      ]
+    },
     {
       "title": "Merge Tactics: Season 12",
       "publishDate": "2026-11-30T14:59:52.030Z",
@@ -26,7 +56,7 @@
         },
         {
           "title": "",
-          "text": "Gingerbread King and Hall Decker Confetti will be available in the Rulers & Cosmetics Shop later in the season!"
+          "text": "Gingerbread King and Hall Decker Confetti will be available in the Rulers & Cosmetics Shop from December 20th until January 10th, 09:00 UTC!"
         },
         {
           "title": "",
@@ -64,14 +94,6 @@
       "category": "Clash Royale",
       "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-11-november-changes",
       "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/2UnOaFiN54EN1PfNgxx1Mz/66877eab3a183d43de98cadf45005aa3/small_thumbnail.jpg",
-      "isSmallNews": true
-    },
-    {
-      "title": "Merge Tactics: Season 11 Balance Changes",
-      "publishDate": "2026-10-27T09:30:00.000+02:00",
-      "category": "Clash Royale",
-      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-11-balance-changes",
-      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/6i6Hs1VQYMHLsnyLny8epm/b59991703c556135ed7ad1c4bb6692a9/MT_balance_changes_hero.jpg",
       "isSmallNews": true
     }
   ]
