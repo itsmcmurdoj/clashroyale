@@ -1,38 +1,76 @@
 {
-  "lastChecked": "2026-12-08T05:51:11.017807+00:00",
+  "lastChecked": "2026-12-08T17:20:37.839345+00:00",
   "source": "https://supercell.com/en/games/clashroyale/blog/",
-  "latestUpdateTitle": "New Season: Fight the Holiday Spirit!",
-  "latestPublishDate": "2026-12-01T09:08:42.589Z",
+  "latestUpdateTitle": "December Balance Changes",
+  "latestPublishDate": "2026-12-08T10:51:41.563Z",
   "articles": [
+    {
+      "title": "December Balance Changes",
+      "publishDate": "2026-12-08T10:51:41.563Z",
+      "category": "Clash Royale",
+      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes",
+      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/2T8EdowCxkHDX5CQXBRLQK/50fc538c7a689feb790956592930d455/720x405.jpg",
+      "isSmallNews": true,
+      "highlights": [
+        {
+          "title": "",
+          "text": "Balance Update \\u2013 December 8th NERFS \\u2b07\\ufe0f"
+        },
+        {
+          "title": "Hero Ice Wizard",
+          "text": "Snowman Hitpoints: 266 \\u2192 81 (-69%) Snowman Freeze Duration: 5s \\u2192 4.5s (-10%) Snowman Defeat Slowdown: 2s \\u2192 0s"
+        },
+        {
+          "title": "",
+          "text": "Hero Ice Wizard's cold companion gets too much guaranteed value for too little risk. We're shaving off some extra stats and removing its slowdown effect after Frosty Fella has melted away."
+        },
+        {
+          "title": "Hero Valkyrie",
+          "text": "Ability Damage/Sec: 388 \\u2192 348 (-10%) Damage Reduction: 15% \\u2192 10% (-33%) Dash Distance: 5.5 \\u2192 5 tiles (-10%)"
+        },
+        {
+          "title": "",
+          "text": "After spending too much time with Golden Knight, Hero Valkyrie's dashing skills make it almost impossible to prevent her from reaching your tower. Her dash distance will now be consistent with Golden Knight's."
+        }
+      ]
+    },
+    {
+      "title": "Merge Tactics Season 12 Balance Changes",
+      "publishDate": "2026-12-08T10:46:30.287Z",
+      "category": "Clash Royale",
+      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-12-balance-changes",
+      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/67Z4It40k1HW5IVXy1dV20/6988bc0f5bb635ba94b75e509390e11a/MT_balance_changes_hero.jpg",
+      "isSmallNews": true,
+      "highlights": [
+        {
+          "title": "",
+          "text": "Balance Update \\u2013 December 8th Troop"
+        },
+        {
+          "title": "Mini P.E.K.K.A",
+          "text": "Pancake Trigger : 5/4/3/2 hits \\u2192 12/10/8/6s"
+        },
+        {
+          "title": "",
+          "text": "Mini P.E.K.K.A\\u2019s pancake timing previously depended on how often he attacked, and synergized a bit too well with Dagger Duchess, even at 1-Star. Trait"
+        },
+        {
+          "title": "Ace",
+          "text": "Bonus Damage : 10%/20%/50% \\u2192 8%/15%/30% (-20%/-25%/-40%) \\u25bc Lifesteal : 15%/25%/50% \\u2192 8%/15%/30% (-46.67%/-40%/-40%) \\u25bc"
+        },
+        {
+          "title": "",
+          "text": "Ace\\u2019s damage and lifesteal made troops tough to take down at higher tiers. We expect that lowering his bonuses will give opponents more room to fight back. Bug Fixes"
+        }
+      ]
+    },
     {
       "title": "New Season: Fight the Holiday Spirit!",
       "publishDate": "2026-12-01T09:08:42.589Z",
       "category": "Clash Royale",
       "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fight-the-holiday-spirit",
       "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/6yuOwxGaFj9Rcc0Sy1fSio/7374f3ebd1a457913be42c4a7286dc81/Holiday_Spirit_ArticleHeroImage_1440x810.jpg",
-      "isSmallNews": true,
-      "highlights": [
-        {
-          "title": "",
-          "text": "The holiday spirit is taking over the Arena, so grab your pancakes, stock up on Rage, unleash your Hogs, and get ready to FIGHT BACK! Here\\u2019s everything you need to know about the upcoming season: New Champion: Barbarian King New Evolution: Archer Queen Game Modes Album Event Community Events Da"
-        },
-        {
-          "title": "Barbarian King",
-          "text": "Ability: Gauntlet Grab Now taking all that rage into the Arena!"
-        },
-        {
-          "title": "",
-          "text": "Every card your opponent plays fuels Barbarian King\\u2019s rage, and once enough cards hit the Arena, his Rage surfaces and remains until he\\u2019s taken down. Activate his ability to gather nearby enemy troops, then watch him plow through them with a single strike of his sword, dealing massive area"
-        },
-        {
-          "title": "Archer Queen",
-          "text": "Cycles : 1 The FIRST Champion Evolution!"
-        },
-        {
-          "title": "",
-          "text": "Evolved Archer Queen\\u2019s got backup: two Sneaky Archers now fight by her side! Activate her ability to turn the whole squad invisible and boost their hit speed. Champion Evolutions come with a twist! Place Archer Queen Evolution in your Wild Slot, and your remaining slots will merge into one othe"
-        }
-      ]
+      "isSmallNews": true
     },
     {
       "title": "Merge Tactics: Season 12",
@@ -40,29 +78,7 @@
       "category": "Clash Royale",
       "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-12",
       "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/4IBn1C5SmAvg4RAxgYLMNB/54c7d56c2ea25792c17e8cb11127c915/small_thumbnail.jpg",
-      "isSmallNews": true,
-      "highlights": [
-        {
-          "title": "",
-          "text": "\\u2018Tis the season for the biggest Merge Tactics update since launch! Coming December 1st: 2-Trait troops are back, a new Ruler joins the party, Ruler Quests 2.0, partial season resets, and a new currency: Merge Tokens! New Ruler"
-        },
-        {
-          "title": "Barbarian King",
-          "text": "Ability : Rallying Rage There\\u2019s no containing it\\u2026 He\\u2019s got plenty of rage to go around!"
-        },
-        {
-          "title": "",
-          "text": "The more HP he loses, the angrier he gets, and the faster his troops become. Their Hit Speed and Movement Speed stack with each round lost. Plus, he\\u2019ll contribute to the Clan Trait count! Ruler Quest : Lose 3/6/9 HP New Skin"
-        },
-        {
-          "title": "",
-          "text": "Gingerbread King and Hall Decker Confetti will be available in the Rulers & Cosmetics Shop from December 20th until January 10th, 09:00 UTC!"
-        },
-        {
-          "title": "",
-          "text": "You can unlock this new Ruler by purchasing his festive skin or by using\\u2026 Merge Tokens! New Currency: Merge Tokens With the new season, Ruler Cards are no more! Now, you can earn Merge Tokens, a new currency that can be used to unlock any Ruler you want, whenever you want."
-        }
-      ]
+      "isSmallNews": true
     },
     {
       "title": "End of Support for Older Devices",
@@ -78,22 +94,6 @@
       "category": "Clash Royale",
       "url": "https://supercell.com/en/games/clashroyale/blog/news/crown-series",
       "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/18zKzB7IE7siWnVqTgdlFy/6eac624578a6e25da7ff9abe4d120e27/small_thumbnail.jpg",
-      "isSmallNews": true
-    },
-    {
-      "title": "New Season: King vs. King!",
-      "publishDate": "2026-10-27T07:49:59.899Z",
-      "category": "Clash Royale",
-      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-king-vs-king",
-      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/2I6fhXFvGzXdsqYFgImRYS/acd3cad0cc7bfe554b0605c6bfb9eb20/Evolution-Giant_ArticleHeroImage_1440x810.jpg",
-      "isSmallNews": true
-    },
-    {
-      "title": "  Merge Tactics: Season 11 (November Changes)",
-      "publishDate": "2026-10-27T09:32:00.000+02:00",
-      "category": "Clash Royale",
-      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-11-november-changes",
-      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/2UnOaFiN54EN1PfNgxx1Mz/66877eab3a183d43de98cadf45005aa3/small_thumbnail.jpg",
       "isSmallNews": true
     }
   ]
