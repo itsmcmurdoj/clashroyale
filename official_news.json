@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-16T08:12:31.281232+00:00",
+  "lastChecked": "2026-12-16T20:30:07.831327+00:00",
   "source": "https://supercell.com/en/games/clashroyale/blog/",
   "latestUpdateTitle": "December Balance Changes",
   "latestPublishDate": "2026-12-08T10:51:41.563Z",
@@ -14,23 +14,23 @@
       "highlights": [
         {
           "title": "",
-          "text": "Balance Update \\u2013 December 8th NERFS \\u2b07\\ufe0f"
+          "text": "Balance Update \\u2013 December 16th NERF \\u2b07\\ufe0f"
         },
         {
-          "title": "Hero Ice Wizard",
-          "text": "Snowman Hitpoints: 266 \\u2192 81 (-69%) Snowman Freeze Duration: 5s \\u2192 4.5s (-10%) Snowman Defeat Slowdown: 2s \\u2192 0s"
-        },
-        {
-          "title": "",
-          "text": "Hero Ice Wizard's cold companion gets too much guaranteed value for too little risk. We're shaving off some extra stats and removing its slowdown effect after Frosty Fella has melted away."
-        },
-        {
-          "title": "Hero Valkyrie",
-          "text": "Ability Damage/Sec: 388 \\u2192 348 (-10%) Damage Reduction: 15% \\u2192 10% (-33%) Dash Distance: 5.5 \\u2192 5 tiles (-10%)"
+          "title": "Archer Queen Evolution",
+          "text": "Sneaky Archers DPS boost removed"
         },
         {
           "title": "",
-          "text": "After spending too much time with Golden Knight, Hero Valkyrie's dashing skills make it almost impossible to prevent her from reaching your tower. Her dash distance will now be consistent with Golden Knight's."
+          "text": "BUFF \\u2b06\\ufe0f"
+        },
+        {
+          "title": "Barbarian King",
+          "text": "Damage : 384 \\u2192 419 Hit Speed : 1.5s \\u2192 1.4s Ability Crown Tower Damage : 563 \\u2192 419"
+        },
+        {
+          "title": "",
+          "text": "Barbarian King wasn\\u2019t packing as much of a punch as expected for his cost, while Evolved Archer Queen and her Sneaky Archers took over the Arena. We\\u2019re powering up Barbarian King and removing the hit speed boost from Evolved Archer Queen\\u2019s Sneaky Archers. Balance Update \\u2013 Decembe"
         }
       ]
     },
