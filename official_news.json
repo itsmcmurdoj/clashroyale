@@ -1,9 +1,39 @@
 {
-  "lastChecked": "2026-12-30T03:56:47.531148+00:00",
+  "lastChecked": "2026-12-30T13:17:46.021196+00:00",
   "source": "https://supercell.com/en/games/clashroyale/blog/",
-  "latestUpdateTitle": "December Balance Changes",
-  "latestPublishDate": "2026-12-08T10:51:41.563Z",
+  "latestUpdateTitle": "Merge Tactics: Season 13",
+  "latestPublishDate": "2026-12-30T07:55:48.719Z",
   "articles": [
+    {
+      "title": "Merge Tactics: Season 13",
+      "publishDate": "2026-12-30T07:55:48.719Z",
+      "category": "Clash Royale",
+      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-13",
+      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/7fKIAXJO0jmKQojdl4ni0p/15c4ad8d2027e4fb542188e4e5a93beb/small_thumbnail.jpg",
+      "isSmallNews": true,
+      "highlights": [
+        {
+          "title": "",
+          "text": "Make way for Merge Tactics and a round of changes to freshen things up for Season 13! Two troops are returning to the lineup, while two others are rotating out. Some are also getting some adjustments to their stats. Check out everything you need to know below! Troop Pool Skeleton Dragon and Electro "
+        },
+        {
+          "title": "",
+          "text": "Highlighted troops are only available as Quest Rewards."
+        },
+        {
+          "title": "Modifiers per League",
+          "text": "League Modifier Bronze I Merge Training Trait Training Bronze II Trade Training Equipment Training Bronze III Tile Training Building Training Silver I Winners Gonna Win Domination Silver II Star Advantage Four Stars Silver III Cursed Tile 3-Star Fantasy Gold I Battle Royale Goblin\\u2019s Treasure Go"
+        },
+        {
+          "title": "",
+          "text": "Balance Changes \\u2013 December 30th Traits"
+        },
+        {
+          "title": "Ranger",
+          "text": "Max Hit Speed Stack : 10 \\u2192 15"
+        }
+      ]
+    },
     {
       "title": "December Balance Changes",
       "publishDate": "2026-12-08T10:51:41.563Z",
@@ -40,29 +70,7 @@
       "category": "Clash Royale",
       "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-12-balance-changes",
       "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/67Z4It40k1HW5IVXy1dV20/6988bc0f5bb635ba94b75e509390e11a/MT_balance_changes_hero.jpg",
-      "isSmallNews": true,
-      "highlights": [
-        {
-          "title": "",
-          "text": "Balance Update \\u2013 December 8th Troop"
-        },
-        {
-          "title": "Mini P.E.K.K.A",
-          "text": "Pancake Trigger : 5/4/3/2 hits \\u2192 12/10/8/6s"
-        },
-        {
-          "title": "",
-          "text": "Mini P.E.K.K.A\\u2019s pancake timing previously depended on how often he attacked, and synergized a bit too well with Dagger Duchess, even at 1-Star. Trait"
-        },
-        {
-          "title": "Ace",
-          "text": "Bonus Damage : 10%/20%/50% \\u2192 8%/15%/30% (-20%/-25%/-40%) \\u25bc Lifesteal : 15%/25%/50% \\u2192 8%/15%/30% (-46.67%/-40%/-40%) \\u25bc"
-        },
-        {
-          "title": "",
-          "text": "Ace\\u2019s damage and lifesteal made troops tough to take down at higher tiers. We expect that lowering his bonuses will give opponents more room to fight back. Bug Fixes"
-        }
-      ]
+      "isSmallNews": true
     },
     {
       "title": "New Season: Fight the Holiday Spirit!",
@@ -86,14 +94,6 @@
       "category": "Clash Royale",
       "url": "https://supercell.com/en/games/clashroyale/blog/news/end-of-support-ios-14-and-android-7",
       "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/650UlgEsqtI3nZcV0lAUaU/3cb9a7c2abf8546b4fa5fdc671b5ab1e/hero.jpg",
-      "isSmallNews": true
-    },
-    {
-      "title": "Crown Series!",
-      "publishDate": "2026-11-25T14:00:00.000+02:00",
-      "category": "Clash Royale",
-      "url": "https://supercell.com/en/games/clashroyale/blog/news/crown-series",
-      "thumbnail": "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/18zKzB7IE7siWnVqTgdlFy/6eac624578a6e25da7ff9abe4d120e27/small_thumbnail.jpg",
       "isSmallNews": true
     }
   ]
